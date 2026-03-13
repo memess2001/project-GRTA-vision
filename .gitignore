@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# macOS
+.DS_Store
+
+# Large binary data (regenerable via train_rssm.py --collect)
+results/models/*/pixel_trajectories_*.npz
+
+# IDE
+.vscode/
+.idea/
